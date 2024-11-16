@@ -1,3 +1,5 @@
-## Components
+### [Home](/)
 
-* [CTAButton](components/CTAButton)
+### Components
+
+* [CTAButton](CTAButton)
