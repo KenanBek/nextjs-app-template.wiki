@@ -1,0 +1,1 @@
+[Home](https://github.com/KenanBek/nextjs-app-template/wiki) | [Preview Components](https://nextjs-app-templates.vercel.app/components)
