@@ -1,6 +1,18 @@
 # CTAButton - Call to Action Button
 
+Call to Action generic button component.
+
 ## Usage
+
+### Import
+
+`CTAButton` is located in `@/components/generic/CTAButton` package.
+
+```tsx
+import CTAButton from "@/components/generic/CTAButton";
+```
+
+### Use
 
 ```tsx
 // Default
