@@ -4,8 +4,8 @@ Welcome to the nextjs-app-template wiki!
 
 ### Generic
 
-- [InfoBox](components/generic/InfoBox)
-- [CTAButton](components/generic/CTAButton)
+- [InfoBox](InfoBox)
+- [CTAButton](CTAButton)
 
 ### Project
 

@@ -41,35 +41,14 @@ interface FooterProps {
 - Customizable description
 - Semantic HTML structure
 
-## Preview
-
-The Footer component includes:
-
-1. Company section (left)
-   - Company name/logo
-   - Description
-   - Theme toggle
-
-2. Navigation sections (right)
-   - Multiple columns of links
-   - Customizable section titles
-   - Hover effects on links
-
-3. Copyright section (bottom)
-   - Automatic year update
-   - Company name
-
 ## Mobile Layout
 
 On mobile devices, the footer adjusts to:
+
 - Stack sections vertically
 - Maintain readability with appropriate spacing
 - Preserve all functionality
 - Responsive grid for link sections
-
-## Demo
-
-https://nextjs-app-templates.vercel.app/components#footer
 
 ## Configuration
 
@@ -93,3 +72,7 @@ footer: {
 ```
 
 The links object can contain multiple sections, each with its own array of links. Section names will be automatically capitalized in the UI.
+
+## Demo
+
+https://nextjs-app-templates.vercel.app/components#footer

@@ -73,10 +73,6 @@ The mobile menu appears on smaller screens and includes:
 - Theme toggle
 - CTA button
 
-## Demo
-
-https://nextjs-app-templates.vercel.app/components#header
-
 ## Configuration
 
 The header can be configured through the `app.config.ts` file:
@@ -90,3 +86,7 @@ header: {
   ];
 }
 ```
+
+## Demo
+
+https://nextjs-app-templates.vercel.app/components#header
