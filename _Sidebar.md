@@ -2,7 +2,7 @@
 - Components:
   - Generic:
     - [CTAButton](CTAButton)
-    - [TOC](components/generic/TOC)
+    - [TOC](TableOfContents)
   - Project:
-    - [Header](components/project/Header)
-    - [Footer](components/project/Footer)
+    - [Header](Header)
+    - [Footer](Footer)
