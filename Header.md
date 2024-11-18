@@ -2,6 +2,10 @@
 
 A responsive navigation header component with support for mobile menu, theme toggle, and customizable navigation links.
 
+## Preview
+
+![image](https://github.com/user-attachments/assets/155af20f-21fe-46e7-8c82-4e7d8fecbb6d)
+
 ## Usage
 
 ### Import
@@ -19,11 +23,11 @@ import Header from "@/components/project/Header";
 <Header />
 
 // Custom navigation links
-<Header 
+<Header
   links={[
     { href: "/about", label: "About" },
     { href: "/contact", label: "Contact" }
-  ]} 
+  ]}
 />
 ```
 
@@ -63,6 +67,7 @@ The Header component includes:
 ## Mobile Menu
 
 The mobile menu appears on smaller screens and includes:
+
 - Hamburger menu toggle
 - Expandable navigation links
 - Theme toggle
@@ -82,6 +87,6 @@ header: {
     { href: "/", label: "Home" },
     { href: "/components", label: "Components" },
     // Add more links as needed
-  ]
+  ];
 }
 ```
