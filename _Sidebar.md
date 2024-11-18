@@ -1,3 +1,7 @@
 - [Home](https://github.com/KenanBek/nextjs-app-template/wiki)
-- [Components](components)
-  - [CTAButton](components/CTAButton)
+- Components:
+  - Generic:
+    - [CTAButton](CTAButton)
+  - Project:
+    - [Header](Header)
+    - [Footer](Footer)
