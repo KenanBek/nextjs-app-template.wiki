@@ -32,13 +32,13 @@ import CTAButton from "@/components/generic/CTAButton";
 ```typescript
 interface CTAButtonProps {
   /** URL that the button links to */
-  href: string
+  href: string;
   /** Content to display inside the button */
-  children: ReactNode
+  children: ReactNode;
   /** Optional CSS classes to add to the button */
-  className?: string
+  className?: string;
   /** Button style variant - 'primary' (default) or 'secondary' */
-  variant?: 'primary' | 'secondary'
+  variant?: "primary" | "secondary";
 }
 ```
 
