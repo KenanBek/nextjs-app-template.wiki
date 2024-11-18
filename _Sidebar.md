@@ -1,6 +1,7 @@
 - [Home](https://github.com/KenanBek/nextjs-app-template/wiki)
 - Components:
   - Generic:
+    - [InfoBox](InfoBox)
     - [CTAButton](CTAButton)
     - [TableOfContents](TableOfContents)
   - Project:

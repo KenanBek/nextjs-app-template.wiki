@@ -6,6 +6,7 @@ Welcome to the nextjs-app-template wiki!
 
 - [InfoBox](InfoBox)
 - [CTAButton](CTAButton)
+- [TableOfContents](TableOfContents)
 
 ### Project
 
