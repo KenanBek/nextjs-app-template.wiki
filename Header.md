@@ -50,6 +50,8 @@ interface HeaderProps {
 
 ## Preview
 
+![image](https://github.com/user-attachments/assets/155af20f-21fe-46e7-8c82-4e7d8fecbb6d)
+
 The Header component includes:
 
 1. Logo section (left)
