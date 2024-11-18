@@ -4,6 +4,8 @@ A responsive table of contents component that organizes navigation links into se
 
 ## Preview
 
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/9481670e-62b7-45e6-8331-06aed6e0c435">
+
 ## Usage
 
 ### Import
