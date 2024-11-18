@@ -27,6 +27,21 @@ import CTAButton from "@/components/generic/CTAButton";
 </CTAButton>
 ```
 
+### Props
+
+```typescript
+interface CTAButtonProps {
+  /** URL that the button links to */
+  href: string
+  /** Content to display inside the button */
+  children: ReactNode
+  /** Optional CSS classes to add to the button */
+  className?: string
+  /** Button style variant - 'primary' (default) or 'secondary' */
+  variant?: 'primary' | 'secondary'
+}
+```
+
 ## Preview
 
 <img width="800" alt="image" src="https://github.com/user-attachments/assets/1b3bf81a-9f0e-4b3f-96f4-72542d5df37c">
