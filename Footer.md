@@ -2,6 +2,10 @@
 
 A responsive footer component with configurable sections, links, theme toggle, and company information.
 
+## Preview
+
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/aef4c454-069f-4208-a671-2b0033ecc6ad">
+
 ## Usage
 
 ### Import
