@@ -1,6 +1,6 @@
 # CTAButton - Call to Action Button
 
-Call to Action generic button component.
+Generic call-to-action button with URL and other props.
 
 ## Usage
 
