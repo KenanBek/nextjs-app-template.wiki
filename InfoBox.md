@@ -4,6 +4,8 @@ A simple container component that provides a clean, card-like presentation for c
 
 ## Preview
 
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/e46568a5-0a78-402b-86a8-0a8b0e5c8101">
+
 The InfoBox component creates a white (or dark in dark mode) container with padding, rounded corners, and a subtle shadow to highlight important content.
 
 ## Usage
