@@ -4,7 +4,7 @@ A reusable page header component that displays a title, optional subtitle with l
 
 ## Preview
 
-<!-- TODO: Add screenshot of PageHeader component -->
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/75ca8ee8-9819-43be-a7c8-6ad3bfaf0146">
 
 [Demo](https://nextjs-app-templates.vercel.app/components#pageheader)
 
