@@ -7,6 +7,8 @@
     - [CTAButton](CTAButton)
     - [ThemeToggle](ThemeToggle)
     - [CodeBlock](CodeBlock)
+    - [FloatingNav](FloatingNav)
+    - [ScrollIndicator](ScrollIndicator)
   - Project components:
     - [Header](Header)
     - [Footer](Footer)

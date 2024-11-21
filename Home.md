@@ -22,6 +22,8 @@ Generic components must be standalone and not use any project or other generic c
 - [CTAButton](CTAButton)
 - [ThemeToggle](ThemeToggle)
 - [CodeBlock](CodeBlock)
+- [FloatingNav](FloatingNav)
+- [ScrollIndicator](ScrollIndicator)
 
 ### Project
 
