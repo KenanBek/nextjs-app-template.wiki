@@ -4,7 +4,7 @@ A reusable floating navigation component that appears when scrolling past the ta
 
 ## Preview
 
-<!-- TODO: Add screenshot of FloatingNav component -->
+![Export-1732227612766](https://github.com/user-attachments/assets/801c0ab7-0679-4d0b-b7f8-d02a53ea945c)
 
 [Demo](https://nextjs-app-templates.vercel.app/components#floatingnav)
 
