@@ -8,6 +8,8 @@ A simple container component that provides a clean, card-like presentation for c
 
 The InfoBox component creates a white (or dark in dark mode) container with padding, rounded corners, and a subtle shadow to highlight important content.
 
+[Demo](https://nextjs-app-templates.vercel.app/components#infobox)
+
 ## Usage
 
 ### Import
@@ -69,7 +71,3 @@ The InfoBox comes with these default styles:
 - Shadow effect
 - White background (dark gray in dark mode)
 - Responsive text color
-
-## Demo
-
-https://nextjs-app-templates.vercel.app/components#infobox

@@ -6,6 +6,8 @@ A responsive navigation header component with support for mobile menu, theme tog
 
 ![image](https://github.com/user-attachments/assets/155af20f-21fe-46e7-8c82-4e7d8fecbb6d)
 
+[Demo](https://nextjs-app-templates.vercel.app/components#header)
+
 ## Usage
 
 ### Import
@@ -86,7 +88,3 @@ header: {
   ];
 }
 ```
-
-## Demo
-
-https://nextjs-app-templates.vercel.app/components#header

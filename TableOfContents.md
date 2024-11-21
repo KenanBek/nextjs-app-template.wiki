@@ -6,6 +6,8 @@ A responsive table of contents component that organizes navigation links into se
 
 <img width="800" alt="image" src="https://github.com/user-attachments/assets/9481670e-62b7-45e6-8331-06aed6e0c435">
 
+[Demo](https://nextjs-app-templates.vercel.app/components#tableofcontents)
+
 ## Usage
 
 ### Import
@@ -87,7 +89,3 @@ The component organizes content into:
    - Section heading
    - List of navigation links
    - Interactive link styling
-
-## Demo
-
-https://nextjs-app-templates.vercel.app/components#tableofcontents

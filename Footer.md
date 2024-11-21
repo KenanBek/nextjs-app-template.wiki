@@ -6,6 +6,8 @@ A responsive footer component with configurable sections, links, theme toggle, a
 
 <img width="800" alt="image" src="https://github.com/user-attachments/assets/aef4c454-069f-4208-a671-2b0033ecc6ad">
 
+[Demo](https://nextjs-app-templates.vercel.app/components#footer)
+
 ## Usage
 
 ### Import
@@ -76,7 +78,3 @@ footer: {
 ```
 
 The links object can contain multiple sections, each with its own array of links. Section names will be automatically capitalized in the UI.
-
-## Demo
-
-https://nextjs-app-templates.vercel.app/components#footer
