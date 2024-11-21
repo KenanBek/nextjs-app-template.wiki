@@ -4,7 +4,7 @@ A reusable theme toggle component that provides light/dark mode switching functi
 
 ## Preview
 
-<!-- TODO: Add screenshot of ThemeToggle component -->
+![Export-1732226480452](https://github.com/user-attachments/assets/5ece3a26-e0fa-4166-bac8-86aa3fc1f771)
 
 [Demo](https://nextjs-app-templates.vercel.app/components#themetoggle)
 
