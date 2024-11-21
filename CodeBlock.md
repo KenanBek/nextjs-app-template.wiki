@@ -4,7 +4,7 @@ A reusable code block component with syntax highlighting, copy functionality, an
 
 ## Preview
 
-<!-- TODO: Add screenshot of CodeBlock component -->
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/5b9172f5-6f1e-4c67-bb6e-0c6b68b75d35">
 
 [Demo](https://nextjs-app-templates.vercel.app/components#codeblock)
 
