@@ -6,6 +6,7 @@
     - [InfoBox](InfoBox)
     - [CTAButton](CTAButton)
     - [ThemeToggle](ThemeToggle)
+    - [CodeBlock](CodeBlock)
   - Project components:
     - [Header](Header)
     - [Footer](Footer)
