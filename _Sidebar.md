@@ -2,9 +2,10 @@
 - Components:
   - Generic components:
     - [PageHeader](PageHeader)
+    - [TableOfContents](TableOfContents)
     - [InfoBox](InfoBox)
     - [CTAButton](CTAButton)
-    - [TableOfContents](TableOfContents)
+    - [ThemeToggle](ThemeToggle)
   - Project components:
     - [Header](Header)
     - [Footer](Footer)
