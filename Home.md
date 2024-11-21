@@ -16,6 +16,7 @@ Generic components must be standalone and not use any project or other generic c
 
 #### List of generic components
 
+- [PageHeader](PageHeader)
 - [InfoBox](InfoBox)
 - [CTAButton](CTAButton)
 - [TableOfContents](TableOfContents)
