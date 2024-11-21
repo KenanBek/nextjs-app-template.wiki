@@ -1,4 +1,6 @@
-Welcome to the nextjs-app-template wiki!
+Welcome to the Next.js App Template wiki!
+
+This wiki page serves as a guide to help you understand and use the components and features of Next.js App Template.
 
 ## Components
 
