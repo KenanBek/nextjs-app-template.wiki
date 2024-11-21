@@ -4,7 +4,7 @@ A reusable scroll progress indicator component that shows how far the user has s
 
 ## Preview
 
-<!-- TODO: Add screenshot of ScrollIndicator component -->
+![Export-1732227824591](https://github.com/user-attachments/assets/6b55d6de-05d9-4c6a-89f0-2748b9e74662)
 
 [Demo](https://nextjs-app-templates.vercel.app/components#scrollindicator)
 
