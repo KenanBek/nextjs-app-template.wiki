@@ -74,6 +74,12 @@ Additionally, project components can use **generic components** as well. Whereas
 - [Header](Header)
 - [Footer](Footer)
 
+## Features
+
+### Analytics
+
+- [Vercel Analytics](Analytics)
+
 ## Configuration
 
 The **Next.js App Template** uses a centralized configuration system defined in the `config` directory. The configuration structure is typed using TypeScript, making it type-safe and easy to maintain.

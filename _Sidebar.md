@@ -13,6 +13,8 @@
   - [Project components](Home#project-components):
     - [Header](Header)
     - [Footer](Footer)
+- [Features](Home#features)
+  - [Analytics](Analytics)
 - [Configuration](Home#configuration)
 
 ---
