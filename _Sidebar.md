@@ -14,3 +14,9 @@
     - [Header](Header)
     - [Footer](Footer)
 - [Configuration](Home#configuration)
+
+---
+
+- [Repository](https://github.com/KenanBek/nextjs-app-template)
+- [Preview Website](https://nextjs-app-templates.vercel.app/)
+- [Preview Components](https://nextjs-app-templates.vercel.app/components)
