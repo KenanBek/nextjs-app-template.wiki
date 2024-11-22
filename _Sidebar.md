@@ -13,3 +13,4 @@
   - [Project components](Home#project-components):
     - [Header](Header)
     - [Footer](Footer)
+- [Configuration](Home#configuration)

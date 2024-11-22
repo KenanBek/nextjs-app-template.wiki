@@ -73,3 +73,74 @@ Additionally, project components can use **generic components** as well. Whereas
 
 - [Header](Header)
 - [Footer](Footer)
+
+## Configuration
+
+The **Next.js App Template** uses a centralized configuration system defined in the `config` directory. The configuration structure is typed using TypeScript, making it type-safe and easy to maintain.
+
+### Configuration Files
+
+- `config/app.config.types.ts` - Contains TypeScript interfaces defining the configuration structure
+- `config/app.config.ts` - Contains the actual configuration implementation
+
+### Configuration Structure
+
+The main configuration object includes the following properties:
+
+```typescript
+{
+  name: string;        // Application name
+  title: string;       // Page title
+  description: string; // Application description
+  logo: {
+    text: string;      // Logo text
+    href: string;      // Logo link URL
+  };
+  header: {
+    links: Array<{     // Navigation links in header
+      href: string;    // Link URL
+      label: string;   // Link text
+    }>;
+  };
+  footer: {
+    title: string;     // Footer title
+    description: string; // Footer description
+    links: {           // Footer link sections
+      [section: string]: Array<{
+        href: string;  // Link URL
+        label: string; // Link text
+      }>;
+    };
+  };
+}
+```
+
+### Using Configuration
+
+You can import and use the configuration in any component:
+
+```tsx
+import appConfig from "@/config/app.config";
+
+export default function MyComponent() {
+  return (
+    <div>
+      <h1>{appConfig.title}</h1>
+      <p>{appConfig.description}</p>
+    </div>
+  );
+}
+```
+
+### Best Practices
+
+1. **Project Components**: Use configuration in project-specific components to maintain consistency across the application.
+
+2. **Generic Components**: Avoid using configuration directly in generic components to keep them reusable across different projects.
+
+3. **Type Safety**: Always use the TypeScript interfaces when extending the configuration to maintain type safety.
+
+4. **Configuration Updates**: When updating the configuration structure, make sure to:
+   - Update the types in `app.config.types.ts`
+   - Update the implementation in `app.config.ts`
+   - Update any components that rely on the changed configuration
