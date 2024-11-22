@@ -2,6 +2,8 @@ Welcome to the Next.js App Template wiki!
 
 This wiki page serves as a guide to help you understand and use the components and features of Next.js App Template.
 
+[Home] · [Repository] · [Preview Website] · [Preview Components]
+
 ## Getting Started
 
 First, clone the repository:
@@ -144,3 +146,8 @@ export default function MyComponent() {
    - Update the types in `app.config.types.ts`
    - Update the implementation in `app.config.ts`
    - Update any components that rely on the changed configuration
+
+[Home]: https://github.com/KenanBek/nextjs-app-template/wiki
+[Repository]: https://github.com/KenanBek/nextjs-app-template
+[Preview Website]: https://nextjs-app-templates.vercel.app/
+[Preview Components]: https://nextjs-app-templates.vercel.app/components
