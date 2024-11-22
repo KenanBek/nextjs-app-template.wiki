@@ -1,6 +1,7 @@
-- [Home](https://github.com/KenanBek/nextjs-app-template/wiki)
-- Components:
-  - Generic components:
+- [Home](Home)
+- [Getting Started](Home#getting-started)
+- [Components](Home#components):
+  - [Generic components](Home#generic-components):
     - [PageHeader](PageHeader)
     - [TableOfContents](TableOfContents)
     - [InfoBox](InfoBox)
@@ -9,6 +10,6 @@
     - [CodeBlock](CodeBlock)
     - [FloatingNav](FloatingNav)
     - [ScrollIndicator](ScrollIndicator)
-  - Project components:
+  - [Project components](Home#project-components):
     - [Header](Header)
     - [Footer](Footer)
